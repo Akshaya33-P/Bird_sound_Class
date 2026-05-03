@@ -1,0 +1,11 @@
+dataset/audio/
+outputs/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+env/
+myenv/
